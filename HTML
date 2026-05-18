@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>আল-মদিনা মাদরাসা</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial;
+  background:#f3f7f4;
+  overflow-x:hidden;
+}
+
+/* ⭐ Floating stars */
+.star{
+  position:absolute;
+  width:4px;
+  height:4px;
+  background:white;
+  border-radius:50%;
+  animation:float 6s infinite ease-in-out;
+  opacity:0.7;
+}
+
+@keyframes float{
+  0%{transform:translateY(0px);opacity:0.3;}
+  50%{transform:translateY(-20px);opacity:1;}
+  100%{transform:translateY(0px);opacity:0.3;}
+}
+
+/* Navbar */
+.nav{
+  background:#0f766e;
+  color:white;
+  padding:15px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+/* 🌙 Hero */
+.hero{
+  position:relative;
+  background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+  url('https://images.unsplash.com/photo-1542810634-71277d95dcbb') center/cover;
+  color:white;
+  text-align:center;
+  padding:120px 20px;
+  animation:fadeIn 2s ease-in-out;
+}
+
+/* fade in animation */
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(20px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+/* glowing moon */
+.moon{
+  position:absolute;
+  top:30px;
+  right:40px;
+  width:60px;
+  height:60px;
+  background:radial-gradient(circle,#fff,#d4af37);
+  border-radius:50%;
+  box-shadow:0 0 20px #d4af37;
+  animation:glow 3s infinite alternate;
+}
+
+@keyframes glow{
+  from{box-shadow:0 0 10px #d4af37;}
+  to{box-shadow:0 0 30px #ffd700;}
+}
+
+.btn{
+  background:#d4af37;
+  padding:10px 20px;
+  border:none;
+  margin-top:20px;
+  font-size:16px;
+  cursor:pointer;
+  border-radius:5px;
+}
+
+/* Section */
+.section{
+  padding:50px 20px;
+  text-align:center;
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 0 10px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+}
+
+/* Notice */
+.notice{
+  background:#fff;
+  margin:20px;
+  padding:20px;
+  border-left:5px solid #0f766e;
+}
+
+/* Footer */
+.footer{
+  background:#0f766e;
+  color:white;
+  text-align:center;
+  padding:15px;
+}
+
+/* stars positions */
+.s1{top:20px;left:30px;}
+.s2{top:80px;left:120px;}
+.s3{top:150px;right:100px;}
+.s4{bottom:100px;left:200px;}
+.s5{bottom:50px;right:50px;}
+
+</style>
+</head>
+
+<body>
+
+<!-- ⭐ stars -->
+<div class="star s1"></div>
+<div class="star s2"></div>
+<div class="star s3"></div>
+<div class="star s4"></div>
+<div class="star s5"></div>
+
+<div class="nav">
+  <h1>আল-মদিনা মাদরাসা</h1>
+  <div>হোম | যোগাযোগ</div>
+</div>
+
+<div class="hero">
+  <div class="moon"></div>
+
+  <h2>ইসলামিক ও আধুনিক শিক্ষার সমন্বয়</h2>
+  <p>ভর্তি চলছে এখনই যোগাযোগ করুন</p>
+  <button class="btn">ভর্তি আবেদন</button>
+</div>
+
+<div class="section">
+  <h2>আমাদের বিভাগসমূহ</h2>
+  <div class="cards">
+    <div class="card">হিফজ বিভাগ</div>
+    <div class="card">নাজেরা বিভাগ</div>
+    <div class="card">মাদানী নেসাব</div>
+  </div>
+</div>
+
+<div class="section">
+  <h2>নোটিশ</h2>
+  <div class="notice">নতুন ভর্তি কার্যক্রম শুরু হয়েছে</div>
+  <div class="notice">শিক্ষা সফরের নিবন্ধন চলছে</div>
+</div>
+
+<div class="footer">
+  © 2026 আল-মদিনা মাদরাসা
+</div>
+
+</body>
+</html>
